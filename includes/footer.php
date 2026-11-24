@@ -93,6 +93,9 @@
                     <a class="text-gray-700 transition hover:text-gray-700/75" href="https://about.armydogcenter.org.pk/"> About us </a>
                   </li>
   
+                  <li>
+                    <a class="text-gray-700 transition hover:text-gray-700/75" href="https://armydogcenter.org.pk/privacy-policy/"> Privacy Policy </a>
+                  </li>
                 </ul>
               </div>
   
