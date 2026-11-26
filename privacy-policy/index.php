@@ -6,23 +6,22 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
 
     <!-------- META TAGS -------->
-    <!-- TITLE & META DESCRIPTION: Replace with your actual SEO title and description -->
-    <title>Privacy Policy - Lorem Ipsum Dolor Sit Amet | Army Dog Center</title>
-    <meta name="description" content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.">
+    <title>Privacy Policy | Army Dog Center Pakistan</title>
+    <meta name="description" content="How Army Dog Center Pakistan collects, uses and protects your information when you visit our website or contact us.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://armydogcenter.org.pk/privacy-policy/">
 
     <!-- Open Graph Meta Tags -->
-    <meta property="og:title" content="Privacy Policy - Lorem Ipsum Dolor Sit Amet | Army Dog Center">
-    <meta property="og:description" content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.">
+    <meta property="og:title" content="Privacy Policy | Army Dog Center Pakistan">
+    <meta property="og:description" content="How Army Dog Center Pakistan collects, uses and protects your information when you visit our website or contact us.">
     <meta property="og:url" content="https://armydogcenter.org.pk/privacy-policy/">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://armydogcenter.org.pk/images/dogimg-14.jpeg">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Privacy Policy - Lorem Ipsum Dolor Sit Amet | Army Dog Center">
-    <meta name="twitter:description" content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.">
+    <meta name="twitter:title" content="Privacy Policy | Army Dog Center Pakistan">
+    <meta name="twitter:description" content="How Army Dog Center Pakistan collects, uses and protects your information when you visit our website or contact us.">
     <meta name="twitter:image" content="https://armydogcenter.org.pk/images/dogimg-14.jpeg">
 
     <!-- Favicon link -->
@@ -62,8 +61,8 @@
     {
         "@context": "https://schema.org",
         "@type": "WebPage",
-        "name": "Privacy Policy - Lorem Ipsum",
-        "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+        "name": "Privacy Policy | Army Dog Center Pakistan",
+        "description": "How Army Dog Center Pakistan collects, uses and protects your information when you visit our website or contact us.",
         "url": "https://armydogcenter.org.pk/privacy-policy/",
         "publisher": {
             "@type": "Organization",
@@ -81,18 +80,15 @@
         <section class="bg-gradient-to-b from-teal-50/60 to-white border-b border-gray-100 py-12 md:py-16">
             <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
                 <span class="inline-flex items-center px-3.5 py-1 rounded-full text-xs font-semibold tracking-wide uppercase bg-teal-100 text-teal-800 mb-4">
-                    <!-- BADGE: Update badge text -->
                     Legal &amp; Transparency
                 </span>
 
-                <!-- PAGE MAIN TITLE: Replace this title with your own heading -->
                 <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 tracking-tight mb-4">
                     Privacy Policy
                 </h1>
 
-                <!-- PAGE MAIN DESCRIPTION: Replace this description with your own introductory text -->
                 <p class="text-lg md:text-xl text-gray-600 max-w-2xl mx-auto leading-relaxed">
-                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.
+                    How Army Dog Center Pakistan collects, uses and protects your information when you visit our website or contact us.
                 </p>
 
                 <!-- Metadata Row -->
@@ -101,8 +97,7 @@
                         <svg class="w-4 h-4 text-teal-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
                         </svg>
-                        <!-- LAST UPDATED: Replace date -->
-                        Last Updated: November 2024
+                        Last Updated: November 25, 2026
                     </span>
                     <span>&bull;</span>
                     <span class="inline-flex items-center gap-1.5">
@@ -122,175 +117,181 @@
 
                     <!-- SECTION 1: Introduction -->
                     <div id="section-1" class="space-y-4">
-                        <!-- TITLE 1: Update section title -->
                         <h2 class="text-2xl font-bold text-gray-900 border-b border-gray-100 pb-3 flex items-center gap-2">
-                            <span class="flex items-center justify-center w-7 h-7 rounded-full bg-teal-500 text-white text-sm font-semibold">1</span>
-                            Lorem Ipsum Dolor Sit Amet - Introduction
+                            <span class="flex flex-shrink-0 items-center justify-center w-7 h-7 rounded-full bg-teal-500 text-white text-sm font-semibold">1</span>
+                            Introduction
                         </h2>
-                        <!-- DESC 1: Update section description -->
-                        <p class="text-gray-600 leading-relaxed">
-                            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
-                        </p>
-                        <p class="text-gray-600 leading-relaxed">
-                            Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio, nullam varius turpis et commodo pharetra, est eros bibendum elit, nec luctus magna felis sollicitudin mauris.
-                        </p>
+                        <p class="text-gray-600 leading-relaxed">This Privacy Policy explains how Army Dog Center Pakistan ("we", "us" or "our") handles information when you visit armydogcenter.org.pk and its subdomains, or contact us by form, phone, email or WhatsApp.</p>
+                        <p class="text-gray-600 leading-relaxed">Please read it before sending us any personal information. If you do not agree with it, please do not submit your details through the website.</p>
                     </div>
 
                     <!-- SECTION 2: Information We Collect -->
                     <div id="section-2" class="space-y-4">
-                        <!-- TITLE 2: Update section title -->
                         <h2 class="text-2xl font-bold text-gray-900 border-b border-gray-100 pb-3 flex items-center gap-2">
-                            <span class="flex items-center justify-center w-7 h-7 rounded-full bg-teal-500 text-white text-sm font-semibold">2</span>
-                            Lorem Ipsum - Information We Collect
+                            <span class="flex flex-shrink-0 items-center justify-center w-7 h-7 rounded-full bg-teal-500 text-white text-sm font-semibold">2</span>
+                            Information We Collect
                         </h2>
-                        <!-- DESC 2: Update section description -->
-                        <p class="text-gray-600 leading-relaxed">
-                            Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo:
-                        </p>
+                        <p class="text-gray-600 leading-relaxed">We collect only the information involved in the following situations:</p>
                         <ul class="space-y-3 mt-3 pl-2">
                             <li class="flex items-start gap-3">
                                 <span class="flex-shrink-0 w-2 h-2 rounded-full bg-teal-500 mt-2"></span>
-                                <span class="text-gray-600 leading-relaxed">
-                                    <strong class="text-gray-800">Lorem Ipsum Personal Details:</strong> Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur.
-                                </span>
+                                <span class="text-gray-600 leading-relaxed"><strong class="text-gray-800">Contact form:</strong> The name, email address, phone number, address and message you enter in the form on our contact page.</span>
                             </li>
                             <li class="flex items-start gap-3">
                                 <span class="flex-shrink-0 w-2 h-2 rounded-full bg-teal-500 mt-2"></span>
-                                <span class="text-gray-600 leading-relaxed">
-                                    <strong class="text-gray-800">Lorem Ipsum Device &amp; Log Data:</strong> At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti.
-                                </span>
+                                <span class="text-gray-600 leading-relaxed"><strong class="text-gray-800">Phone, email and WhatsApp:</strong> Your phone number or email address, the contents of your messages and any details, location or files you choose to share with us.</span>
                             </li>
                             <li class="flex items-start gap-3">
                                 <span class="flex-shrink-0 w-2 h-2 rounded-full bg-teal-500 mt-2"></span>
-                                <span class="text-gray-600 leading-relaxed">
-                                    <strong class="text-gray-800">Lorem Ipsum Communications:</strong> Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates repudiandae.
-                                </span>
+                                <span class="text-gray-600 leading-relaxed"><strong class="text-gray-800">Technical data:</strong> Our web server and the third-party services listed below may receive your IP address, browser and device type, the pages requested, the referring page and the date and time of the visit.</span>
                             </li>
                         </ul>
                     </div>
 
                     <!-- SECTION 3: How We Use Information -->
                     <div id="section-3" class="space-y-4">
-                        <!-- TITLE 3: Update section title -->
                         <h2 class="text-2xl font-bold text-gray-900 border-b border-gray-100 pb-3 flex items-center gap-2">
-                            <span class="flex items-center justify-center w-7 h-7 rounded-full bg-teal-500 text-white text-sm font-semibold">3</span>
-                            Lorem Ipsum - How We Use Your Information
+                            <span class="flex flex-shrink-0 items-center justify-center w-7 h-7 rounded-full bg-teal-500 text-white text-sm font-semibold">3</span>
+                            How We Use Information
                         </h2>
-                        <!-- DESC 3: Update section description -->
-                        <p class="text-gray-600 leading-relaxed">
-                            Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet:
-                        </p>
-                        <div class="grid sm:grid-cols-2 gap-4 mt-4">
-                            <div class="p-4 rounded-xl bg-gray-50 border border-gray-100">
-                                <h3 class="font-semibold text-gray-900 mb-1">Lorem Service Delivery</h3>
-                                <p class="text-sm text-gray-600">Consectetur adipiscing elit pellentesque habitant morbi tristique senectus et netus.</p>
-                            </div>
-                            <div class="p-4 rounded-xl bg-gray-50 border border-gray-100">
-                                <h3 class="font-semibold text-gray-900 mb-1">Lorem Security &amp; Safety</h3>
-                                <p class="text-sm text-gray-600">Faucibus pulvinar elementum integer enim neque volutpat ac tincidunt vitae.</p>
-                            </div>
-                            <div class="p-4 rounded-xl bg-gray-50 border border-gray-100">
-                                <h3 class="font-semibold text-gray-900 mb-1">Lorem Customer Support</h3>
-                                <p class="text-sm text-gray-600">Amet venenatis urna cursus eget nunc scelerisque viverra mauris in aliquam.</p>
-                            </div>
-                            <div class="p-4 rounded-xl bg-gray-50 border border-gray-100">
-                                <h3 class="font-semibold text-gray-900 mb-1">Lorem Legal Compliance</h3>
-                                <p class="text-sm text-gray-600">Eget nunc lobortis mattis aliquam faucibus purus in massa tempor nec feugiat.</p>
-                            </div>
-                        </div>
+                        <p class="text-gray-600 leading-relaxed">We use this information to:</p>
+                        <ul class="space-y-3 mt-3 pl-2">
+                            <li class="flex items-start gap-3">
+                                <span class="flex-shrink-0 w-2 h-2 rounded-full bg-teal-500 mt-2"></span>
+                                <span class="text-gray-600 leading-relaxed"><strong class="text-gray-800">Respond to you:</strong> Answer your questions and requests.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="flex-shrink-0 w-2 h-2 rounded-full bg-teal-500 mt-2"></span>
+                                <span class="text-gray-600 leading-relaxed"><strong class="text-gray-800">Provide our services:</strong> Arrange the assistance or service you ask us about, including contacting you about it.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="flex-shrink-0 w-2 h-2 rounded-full bg-teal-500 mt-2"></span>
+                                <span class="text-gray-600 leading-relaxed"><strong class="text-gray-800">Keep the website working:</strong> Deliver pages, fix faults and protect the website against misuse.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="flex-shrink-0 w-2 h-2 rounded-full bg-teal-500 mt-2"></span>
+                                <span class="text-gray-600 leading-relaxed"><strong class="text-gray-800">Meet legal duties:</strong> Comply with applicable law and lawful requests from authorities.</span>
+                            </li>
+                        </ul>
                     </div>
 
-                    <!-- SECTION 4: Cookies & Tracking Technologies -->
+                    <!-- SECTION 4: Cookies &amp; Tracking -->
                     <div id="section-4" class="space-y-4">
-                        <!-- TITLE 4: Update section title -->
                         <h2 class="text-2xl font-bold text-gray-900 border-b border-gray-100 pb-3 flex items-center gap-2">
-                            <span class="flex items-center justify-center w-7 h-7 rounded-full bg-teal-500 text-white text-sm font-semibold">4</span>
-                            Lorem Ipsum - Cookies &amp; Tracking Technologies
+                            <span class="flex flex-shrink-0 items-center justify-center w-7 h-7 rounded-full bg-teal-500 text-white text-sm font-semibold">4</span>
+                            Cookies &amp; Tracking
                         </h2>
-                        <!-- DESC 4: Update section description -->
-                        <p class="text-gray-600 leading-relaxed">
-                            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
-                        </p>
-                        <p class="text-gray-600 leading-relaxed">
-                            Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-                        </p>
+                        <p class="text-gray-600 leading-relaxed">The public pages of this website do not set their own cookies for visitors. A login session cookie is used only in the restricted area used by our site administrators.</p>
+                        <p class="text-gray-600 leading-relaxed">We do not use analytics or advertising trackers on this website. Third-party services loaded by our pages may set their own cookies or similar technologies under their own policies. You can block or delete cookies in your browser settings, although some features may then not work correctly.</p>
                     </div>
 
-                    <!-- SECTION 5: Third-Party Services -->
+                    <!-- SECTION 5: Third-Party Services &amp; Links -->
                     <div id="section-5" class="space-y-4">
-                        <!-- TITLE 5: Update section title -->
                         <h2 class="text-2xl font-bold text-gray-900 border-b border-gray-100 pb-3 flex items-center gap-2">
-                            <span class="flex items-center justify-center w-7 h-7 rounded-full bg-teal-500 text-white text-sm font-semibold">5</span>
-                            Lorem Ipsum - Third-Party Services &amp; Links
+                            <span class="flex flex-shrink-0 items-center justify-center w-7 h-7 rounded-full bg-teal-500 text-white text-sm font-semibold">5</span>
+                            Third-Party Services &amp; Links
                         </h2>
-                        <!-- DESC 5: Update section description -->
-                        <p class="text-gray-600 leading-relaxed">
-                            Viverra accumsan in nisl nisi scelerisque eu ultrices vitae auctor. Phasellus egestas tellus rutrum tellus pellentesque eu tincidunt tortor aliquam. Id interdum velit laoreet id donec ultrices tincidunt arcu non sodales.
-                        </p>
-                        <p class="text-gray-600 leading-relaxed">
-                            Diam maecenas ultricies mi eget mauris pharetra et ultrices neque. Vulputate odio ut enim blandit volutpat maecenas volutpat blandit aliquam.
-                        </p>
+                        <p class="text-gray-600 leading-relaxed">Our website relies on services run by other companies. Your browser connects to them directly, so they receive technical data such as your IP address:</p>
+                        <ul class="space-y-3 mt-3 pl-2">
+                            <li class="flex items-start gap-3">
+                                <span class="flex-shrink-0 w-2 h-2 rounded-full bg-teal-500 mt-2"></span>
+                                <span class="text-gray-600 leading-relaxed"><strong class="text-gray-800">EmailJS:</strong> Processes contact form submissions and delivers them to us by email.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="flex-shrink-0 w-2 h-2 rounded-full bg-teal-500 mt-2"></span>
+                                <span class="text-gray-600 leading-relaxed"><strong class="text-gray-800">Content delivery networks:</strong> Tailwind CSS, unpkg and jsDelivr deliver the styling and scripts used by our pages.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="flex-shrink-0 w-2 h-2 rounded-full bg-teal-500 mt-2"></span>
+                                <span class="text-gray-600 leading-relaxed"><strong class="text-gray-800">Google Fonts:</strong> Delivers the fonts used on our pages.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="flex-shrink-0 w-2 h-2 rounded-full bg-teal-500 mt-2"></span>
+                                <span class="text-gray-600 leading-relaxed"><strong class="text-gray-800">External links:</strong> Links to WhatsApp, YouTube, Facebook and other websites take you to services we do not control. Their own privacy policies apply.</span>
+                            </li>
+                        </ul>
                     </div>
 
-                    <!-- SECTION 6: Data Security & Protection -->
+                    <!-- SECTION 6: Sharing of Information -->
                     <div id="section-6" class="space-y-4">
-                        <!-- TITLE 6: Update section title -->
                         <h2 class="text-2xl font-bold text-gray-900 border-b border-gray-100 pb-3 flex items-center gap-2">
-                            <span class="flex items-center justify-center w-7 h-7 rounded-full bg-teal-500 text-white text-sm font-semibold">6</span>
-                            Lorem Ipsum - Data Security &amp; Protection
+                            <span class="flex flex-shrink-0 items-center justify-center w-7 h-7 rounded-full bg-teal-500 text-white text-sm font-semibold">6</span>
+                            Sharing of Information
                         </h2>
-                        <!-- DESC 6: Update section description -->
-                        <p class="text-gray-600 leading-relaxed">
-                            In vitae turpis massa sed elementum tempus egestas sed sed. Convallis convallis tellus id interdum velit laoreet id donec ultrices. Quis imperdiet massa tincidunt nunc pulvinar sapien et ligula ullamcorper.
-                        </p>
-                        <p class="text-gray-600 leading-relaxed">
-                            Tortor dignissim convallis aenean et tortor at risus viverra adipiscing. Mattis nunc sed blandit libero volutpat sed cras ornare arcu. Nisl vel pretium lectus quam id leo in vitae turpis.
-                        </p>
+                        <p class="text-gray-600 leading-relaxed">We do not sell or rent your personal information. We share it only with service providers that help us run the website and handle messages, where the law requires it, or where it is needed to protect the safety or rights of any person.</p>
+                        <p class="text-gray-600 leading-relaxed">These providers may process information on servers outside Pakistan.</p>
                     </div>
 
-                    <!-- SECTION 7: Your Rights & Options -->
+                    <!-- SECTION 7: Data Security &amp; Retention -->
                     <div id="section-7" class="space-y-4">
-                        <!-- TITLE 7: Update section title -->
                         <h2 class="text-2xl font-bold text-gray-900 border-b border-gray-100 pb-3 flex items-center gap-2">
-                            <span class="flex items-center justify-center w-7 h-7 rounded-full bg-teal-500 text-white text-sm font-semibold">7</span>
-                            Lorem Ipsum - Your Privacy Rights
+                            <span class="flex flex-shrink-0 items-center justify-center w-7 h-7 rounded-full bg-teal-500 text-white text-sm font-semibold">7</span>
+                            Data Security &amp; Retention
                         </h2>
-                        <!-- DESC 7: Update section description -->
-                        <p class="text-gray-600 leading-relaxed">
-                            Amet facilisis magna etiam tempor orci eu lobortis elementum nibh. Nisi porta lorem mollis aliquam ut porttitor leo a diam. Vitae proin sagittis nisl rhoncus mattis rhoncus urna neque viverra.
-                        </p>
-                        <p class="text-gray-600 leading-relaxed">
-                            Velit euismod in pellentesque massa placerat duis ultricies lacus sed. Dignissim cras tincidunt lobortis feugiat vivamus at augue eget arcu.
-                        </p>
+                        <p class="text-gray-600 leading-relaxed">We take reasonable steps to protect your information. However, no method of sending or storing data over the internet is completely secure, and we cannot guarantee absolute security. Please do not send sensitive information, such as identity card, bank or card details, through the contact form.</p>
+                        <p class="text-gray-600 leading-relaxed">We keep messages and contact details only for as long as needed to deal with your request, keep necessary records or meet legal obligations.</p>
                     </div>
 
-                    <!-- SECTION 8: Updates to This Policy -->
+                    <!-- SECTION 8: Your Rights &amp; Choices -->
                     <div id="section-8" class="space-y-4">
-                        <!-- TITLE 8: Update section title -->
                         <h2 class="text-2xl font-bold text-gray-900 border-b border-gray-100 pb-3 flex items-center gap-2">
-                            <span class="flex items-center justify-center w-7 h-7 rounded-full bg-teal-500 text-white text-sm font-semibold">8</span>
-                            Lorem Ipsum - Updates &amp; Amendments
+                            <span class="flex flex-shrink-0 items-center justify-center w-7 h-7 rounded-full bg-teal-500 text-white text-sm font-semibold">8</span>
+                            Your Rights &amp; Choices
                         </h2>
-                        <!-- DESC 8: Update section description -->
-                        <p class="text-gray-600 leading-relaxed">
-                            Morbi tristique senectus et netus et malesuada fames ac turpis. Ultricies mi quis hendrerit dolor magna eget est lorem ipsum. Ullamcorper eget nulla facilisi etiam dignissim diam quis enim lobortis.
-                        </p>
+                        <p class="text-gray-600 leading-relaxed">You may contact us to ask us to:</p>
+                        <ul class="space-y-3 mt-3 pl-2">
+                            <li class="flex items-start gap-3">
+                                <span class="flex-shrink-0 w-2 h-2 rounded-full bg-teal-500 mt-2"></span>
+                                <span class="text-gray-600 leading-relaxed">Tell you what personal information we hold about you.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="flex-shrink-0 w-2 h-2 rounded-full bg-teal-500 mt-2"></span>
+                                <span class="text-gray-600 leading-relaxed">Correct information that is wrong or out of date.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="flex-shrink-0 w-2 h-2 rounded-full bg-teal-500 mt-2"></span>
+                                <span class="text-gray-600 leading-relaxed">Delete your information, unless we need to keep it for legal reasons.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="flex-shrink-0 w-2 h-2 rounded-full bg-teal-500 mt-2"></span>
+                                <span class="text-gray-600 leading-relaxed">Stop contacting you.</span>
+                            </li>
+                        </ul>
                     </div>
 
-                    <!-- SECTION 9: Contact Information -->
-                    <div id="section-9" class="p-6 md:p-8 rounded-2xl bg-teal-50/70 border border-teal-100 space-y-4">
-                        <!-- TITLE 9: Update section title -->
+                    <!-- SECTION 9: Children's Privacy -->
+                    <div id="section-11" class="space-y-4">
+                        <h2 class="text-2xl font-bold text-gray-900 border-b border-gray-100 pb-3 flex items-center gap-2">
+                            <span class="flex flex-shrink-0 items-center justify-center w-7 h-7 rounded-full bg-teal-500 text-white text-sm font-semibold">9</span>
+                            Children's Privacy
+                        </h2>
+                        <p class="text-gray-600 leading-relaxed">Our website and services are intended for adults. We do not knowingly collect personal information from children. If you believe a child has sent us personal information, please contact us so that we can delete it.</p>
+                    </div>
+
+                    <!-- SECTION 10: Changes to This Policy -->
+                    <div id="section-10" class="space-y-4">
+                        <h2 class="text-2xl font-bold text-gray-900 border-b border-gray-100 pb-3 flex items-center gap-2">
+                            <span class="flex flex-shrink-0 items-center justify-center w-7 h-7 rounded-full bg-teal-500 text-white text-sm font-semibold">10</span>
+                            Changes to This Policy
+                        </h2>
+                        <p class="text-gray-600 leading-relaxed">We may update this policy when our website or practices change. The new version will be posted on this page with a revised "Last Updated" date.</p>
+                    </div>
+
+                    <!-- SECTION 11: Contact Information -->
+                    <div id="section-11" class="p-6 md:p-8 rounded-2xl bg-teal-50/70 border border-teal-100 space-y-4">
                         <h2 class="text-xl md:text-2xl font-bold text-gray-900 flex items-center gap-2">
                             <svg class="w-6 h-6 text-teal-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
                             </svg>
-                            Lorem Ipsum - Contact Us Regarding Privacy
+                            Contact Us
                         </h2>
-                        <!-- DESC 9: Update section description -->
                         <p class="text-gray-600 leading-relaxed">
-                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. If you have any questions or concerns regarding our privacy practices, please reach out to us:
+                            If you have any questions or concerns regarding our privacy practices, please reach out to us:
                         </p>
                         <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                            <a href="mailto:wasimakram14071992@gmail.com" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-white hover:bg-gray-100 text-gray-700 font-medium rounded-full border border-gray-300 transition-colors text-sm shadow-sm break-all">
+                                wasimakram14071992@gmail.com
+                            </a>
                             <a href="tel:03003006220" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-teal-500 hover:bg-teal-600 text-white font-medium rounded-full transition-colors text-sm shadow-sm">
                                 <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 16 16">
                                     <path fill-rule="evenodd" d="M1.885.511a1.745 1.745 0 0 1 2.61.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z"/>
